@@ -23,7 +23,7 @@ window.MENU = [
     titolo: 'Antipasti',
     foto: 'assets/img/foto/tagliere-salumi-formaggi.jpg',
     piatti: [
-      { nome: 'Antipasto di salumi "Il Macellaio"', prezzo: 20, allergeni: ['latte', 'frutta a guscio'], stima: true },
+      { nome: 'Antipasto di salumi "Il Macellaio"', prezzo: 25, allergeni: ['latte', 'frutta a guscio'], stima: true },
       { nome: 'Patatine fritte', descrizione: 'Patate fresche, tagliate al momento', prezzo: 4, allergeni: [] },
       { nome: 'Aggiunta di contorni', prezzo: 1, allergeni: 'contorni' },
       { nome: 'Polpettine fritte di vitello', prezzo: 10, allergeni: ['glutine', 'uova', 'latte'], stima: true },

@@ -7,7 +7,7 @@
  * allergeni: quelli del Reg. UE 1169/2011 (glutine, crostacei, uova, pesce, arachidi, soia, latte, frutta a guscio,
  * sedano, senape, sesamo, solfiti, lupini, molluschi) ricavati dagli ingredienti dichiarati ([] = nessuno dei 14).
  * locandina (facoltativa): immagine mostrata intera sotto il piatto (src, alt, w, h).
- * allergeni: 'contorni' = dipendono dai contorni scelti. 'chiedi' = non ancora confermati dal locale, si rimanda al personale. stima: true = ingredienti non dichiarati dal locale,
+ * allergeni: 'contorni' = dipendono dai contorni scelti. 'chiedi' = nessuno tra gli ingredienti indicati, ma non confermato dal locale: si rimanda al personale. stima: true = ingredienti non dichiarati dal locale,
  * allergeni ricavati dalla ricetta tipica. TUTTO DA FAR CONFERMARE AL LOCALE, che ne è responsabile per legge.
  */
 window.MENU_INFO = {

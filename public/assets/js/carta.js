@@ -26,7 +26,7 @@
   function allergeni(p) {
     if (!p.allergeni) return '';
     if (p.allergeni === 'contorni') return '<p class="voce-allergeni voce-allergeni-no">Allergeni: in base ai contorni scelti (il formaggio contiene latte)</p>';
-    if (p.allergeni === 'chiedi') return '<p class="voce-allergeni voce-allergeni-no">Allergeni: chiedi al personale</p>';
+    if (p.allergeni === 'chiedi') return '<p class="voce-allergeni voce-allergeni-no">Nessun allergene tra gli ingredienti indicati · chiedi conferma al personale</p>';
     if (!p.allergeni.length) return '<p class="voce-allergeni voce-allergeni-no">Nessun allergene · senza glutine e lattosio</p>';
     return '<ul class="voce-allergeni" aria-label="Allergeni e intolleranze"><li class="voce-allergeni-titolo" aria-hidden="true">Allergeni</li>' + p.allergeni.map(function (a) { return '<li>' + testo(a) + '</li>'; }).join('') + '</ul>';
   }

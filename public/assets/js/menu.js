@@ -6,7 +6,8 @@
  * Le sezioni con frollatura: true mostrano i piatti come le tappe della frollatura (giorni: 30…).
  * allergeni: quelli del Reg. UE 1169/2011 (glutine, crostacei, uova, pesce, arachidi, soia, latte, frutta a guscio,
  * sedano, senape, sesamo, solfiti, lupini, molluschi) ricavati dagli ingredienti dichiarati ([] = nessuno dei 14).
- * allergeni: 'contorni' = dipendono dai contorni scelti. stima: true = ingredienti non dichiarati dal locale,
+ * locandina (facoltativa): immagine mostrata intera sotto il piatto (src, alt, w, h).
+ * allergeni: 'contorni' = dipendono dai contorni scelti. 'chiedi' = non ancora confermati dal locale, si rimanda al personale. stima: true = ingredienti non dichiarati dal locale,
  * allergeni ricavati dalla ricetta tipica. TUTTO DA FAR CONFERMARE AL LOCALE, che ne è responsabile per legge.
  */
 window.MENU_INFO = {
@@ -56,6 +57,10 @@ window.MENU = [
       { nome: 'Nuggets di pollo artigianali', descrizione: 'Impanati con uova e pangrattato', prezzo: 6, allergeni: ['glutine', 'uova'] },
       { nome: 'Alette di pollo', prezzo: 6, allergeni: [], stima: true },
       { nome: 'Salsiccia artigianale', descrizione: 'Carne di suino, sale e pepe. Con 3 contorni a scelta e le salse', prezzo: 8, allergeni: [] },
+      {
+        nome: 'Cotechino Vulcano', descrizione: 'Nostra produzione: cotechino artigianale con crema di cotenna, aglio, sale, pepe e una decisa nota piccante', prezzo: 10, allergeni: 'chiedi',
+        locandina: { src: 'assets/img/foto/cotechino-vulcano.jpg', alt: 'Locandina del Cotechino Vulcano, nostra produzione, 10 euro: due cotechini alla brace su un letto di rucola', w: 1300, h: 866 },
+      },
       { nome: 'Hamburger artigianale di scottona o marchigiana', descrizione: 'Carne, sale e pepe. 250 g, con 3 contorni a scelta', prezzo: 15, allergeni: [] },
       { nome: 'Mix di carne', descrizione: 'Salsiccia e cotechino artigianali, vitello e pollo, con 1 contorno a scelta', prezzo: 30, allergeni: [], stima: true },
       { nome: 'Arrosto di maiale', descrizione: '300 g, con 3 contorni a scelta', prezzo: 14, allergeni: [], stima: true },

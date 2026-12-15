@@ -18,6 +18,7 @@
       '<span class="voce-prezzo">' + prezzo(p) + '</span></div>' +
       (p.descrizione ? '<p>' + testo(p.descrizione) + '</p>' : '') +
       allergeni(p) +
+      (p.locandina ? '<img class="voce-locandina" src="../' + testo(p.locandina.src) + '" alt="' + testo(p.locandina.alt) + '" width="' + p.locandina.w + '" height="' + p.locandina.h + '" loading="lazy">' : '') +
       '</li>';
   }
 
@@ -25,6 +26,7 @@
   function allergeni(p) {
     if (!p.allergeni) return '';
     if (p.allergeni === 'contorni') return '<p class="voce-allergeni voce-allergeni-no">Allergeni: in base ai contorni scelti (il formaggio contiene latte)</p>';
+    if (p.allergeni === 'chiedi') return '<p class="voce-allergeni voce-allergeni-no">Allergeni: chiedi al personale</p>';
     if (!p.allergeni.length) return '<p class="voce-allergeni voce-allergeni-no">Nessun allergene · senza glutine e lattosio</p>';
     return '<ul class="voce-allergeni" aria-label="Allergeni e intolleranze"><li class="voce-allergeni-titolo" aria-hidden="true">Allergeni</li>' + p.allergeni.map(function (a) { return '<li>' + testo(a) + '</li>'; }).join('') + '</ul>';
   }

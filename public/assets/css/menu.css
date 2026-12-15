@@ -121,6 +121,7 @@ html { scroll-padding-top: 130px; }
 .voce .voce-allergeni-no { font-size: 12px; color: var(--osso-3); margin-top: 6px; }
 .voce p { margin: 5px 0 0; color: var(--osso-2); font-size: .95em; }
 
+.voce-locandina { display: block; width: 100%; height: auto; border-radius: 20px; margin: 16px 0 4px; }
 .portata-foto { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px; margin: 18px 0 6px; display: block; }
 
 /* Le carni del momento */
@@ -181,7 +182,7 @@ html { scroll-padding-top: 130px; }
 /* Stampa: il menu su carta, chiaro e senza decorazioni */
 @media print {
   .carta { background: #fff; color: #111; }
-  .carta-testata, .carta-schede, .carta-braci, .carta-azioni, .carta-sito, .grana, .salta, .carta-apertura-foto, .carta-apertura::after, .portata-foto, .carta-carni { display: none !important; }
+  .carta-testata, .carta-schede, .carta-braci, .carta-azioni, .carta-sito, .grana, .salta, .carta-apertura-foto, .carta-apertura::after, .portata-foto, .voce-locandina, .carta-carni { display: none !important; }
   .carta-apertura { background: none; padding: 0 0 10px; }
   .carta-apertura h1 em { color: #b3121b; -webkit-text-fill-color: #b3121b; background: none; }
   .carta-pillole li { border-color: #ccc; color: #333; background: none; }
